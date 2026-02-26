@@ -4,10 +4,12 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "bun --node run --watch src/index.ts"
+    "dev": "bun --node run --watch src/index.ts",
+    "build": "tsup"
   },
   "devDependencies": {
-    "@types/node": "latest"
+    "@types/node": "latest",
+    "tsup": "^8.5.1"
   },
   "peerDependencies": {
     "typescript": "^5"
